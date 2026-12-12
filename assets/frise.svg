@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" role="img" aria-label="ornement">
+  <line x1="60" y1="18" x2="548" y2="18" stroke="#8a6d3b" stroke-width="1"/>
+  <line x1="652" y1="18" x2="1140" y2="18" stroke="#8a6d3b" stroke-width="1"/>
+  <path d="M600 8 L610 18 L600 28 L590 18 Z" fill="#ef4444"/>
+  <circle cx="566" cy="18" r="2.5" fill="#8a6d3b"/>
+  <circle cx="634" cy="18" r="2.5" fill="#8a6d3b"/>
+</svg>

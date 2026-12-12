@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="titre">
+  <title id="titre">cameleonnbss — systèmes, Android, IA locale, sécurité</title>
+  <rect width="1200" height="280" fill="#0d1117"/>
+  <rect x="14" y="14" width="1172" height="252" fill="none" stroke="#8a6d3b" stroke-width="1.5"/>
+  <rect x="22" y="22" width="1156" height="236" fill="none" stroke="#8a6d3b" stroke-width="0.75" opacity="0.55"/>
+
+  <g fill="none" stroke="#8a6d3b" stroke-width="1.25">
+    <path d="M22 64 C22 40 40 22 64 22"/>
+    <path d="M1136 22 C1160 22 1178 40 1178 64"/>
+    <path d="M22 216 C22 240 40 258 64 258"/>
+    <path d="M1136 258 C1160 258 1178 240 1178 216"/>
+  </g>
+
+  <g transform="translate(150 140)">
+    <circle r="58" fill="#ef4444"/>
+    <circle r="50" fill="none" stroke="#0d1117" stroke-width="1.25" opacity="0.35"/>
+    <text y="16" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-style="italic" letter-spacing="1" fill="#0d1117">CB</text>
+  </g>
+
+  <text x="690" y="144" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="66" letter-spacing="4" fill="#f0f6fc">cameleonnbss</text>
+  <line x1="450" y1="174" x2="930" y2="174" stroke="#8a6d3b" stroke-width="1"/>
+  <path d="M690 166 L698 174 L690 182 L682 174 Z" fill="#ef4444"/>
+  <text x="690" y="210" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="5" fill="#c9d1d9">SYSTÈMES · ANDROID · IA LOCALE · SÉCURITÉ</text>
+</svg>
