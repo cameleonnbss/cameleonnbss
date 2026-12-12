@@ -1,17 +1,16 @@
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cameleonnbss/cameleonnbss/main/assets/entete.svg" width="100%" alt="cameleonnbss — systèmes, Android, IA locale, sécurité" />
+</p>
 
-<img src="https://github.com/cameleonnbss.png" width="140" alt="Photo de profil de cameleonnbss" />
+<p align="center">
+  <b>Je construis des systèmes, pas des démos.</b><br />
+  Un noyau C/ASM qui boote en BIOS et UEFI. Des outils Android sans root. Une IA qui tient sur une clé USB. Des scanners de sécurité livrés en exe.
+</p>
 
-# cameleonnbss
-
-**Je construis des systèmes, pas des démos.**
-
-OS maison, outils Android, IA locale, sécurité offensive.
-
-<a href="https://github.com/cameleonnbss?tab=repositories"><img src="https://img.shields.io/badge/d%C3%A9p%C3%B4ts-voir%20tout-ef4444?style=flat-square&labelColor=0d1117" alt="Voir tous les dépôts" /></a>
-<img src="https://img.shields.io/badge/-France-ef4444?style=flat-square&labelColor=0d1117" alt="France" />
-
-</div>
+<p align="center">
+  <a href="https://github.com/cameleonnbss?tab=repositories"><img src="https://img.shields.io/badge/d%C3%A9p%C3%B4ts-voir%20tout-ef4444?style=flat-square&labelColor=0d1117" alt="Voir tous les dépôts" /></a>
+  <img src="https://img.shields.io/badge/-France-ef4444?style=flat-square&labelColor=0d1117" alt="France" />
+</p>
 
 ## Stack
 
@@ -32,6 +31,10 @@ OS maison, outils Android, IA locale, sécurité offensive.
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cameleonnbss/cameleonnbss/main/assets/frise.svg" width="55%" alt="" />
+</p>
+
 ## Statistiques
 
 <p align="center">
@@ -47,16 +50,32 @@ OS maison, outils Android, IA locale, sécurité offensive.
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=cameleonnbss&bg_color=0d1117&color=c9d1d9&line=ef4444&point=ef4444&area=true&hide_border=true&custom_title=Activit%C3%A9" width="90%" alt="Graphe d'activité" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cameleonnbss/cameleonnbss/main/assets/frise.svg" width="55%" alt="" />
+</p>
+
 ## Projets
 
 | Projet | Langage | Ce que ça fait |
 | --- | --- | --- |
-| **[windclone](https://github.com/cameleonnbss/windclone)** | C / ASM | Système d'exploitation écrit de zéro : noyau, boot Limine, ISO BIOS + UEFI, interface inspirée de Windows. |
-| **[originos-toolkit](https://github.com/cameleonnbss/originos-toolkit)** | Kotlin | Boîte à outils sans root pour Vivo / iQOO : fréquence par appli, 39 tweaks réversibles, débloat, index no-root. |
-| **[Portable-USB-AI-Studio](https://github.com/cameleonnbss/Portable-USB-AI-Studio)** | JavaScript | Studio IA local qui tourne depuis une clé USB : texte, image, vidéo, voix, agents de code. 100 % hors ligne. |
-| **[autosecaudit](https://github.com/cameleonnbss/autosecaudit)** | Python | Scanner de sécurité web et infra : 45+ modules, OSINT, rapports HTML/JSON/MD, un seul exe Windows. |
-| **[dolphy-enhanced](https://github.com/cameleonnbss/dolphy-enhanced)** | Kotlin | Multi-outil Android pour la recherche sur les protocoles sans fil : NFC/RFID, Bluetooth, émulation matérielle, 15 langues. |
-| **[aegis-antivirus](https://github.com/cameleonnbss/aegis-antivirus)** | Rust | Antivirus local défensif : signatures SHA-256, quarantaine chiffrée, filtrage DNS, interface web locale. |
+| **[windclone](https://github.com/cameleonnbss/windclone)** | C / ASM | Noyau et shell écrits de zéro, boot Limine, ISO hybride BIOS + UEFI, bureau, explorateur et terminal en ring 3. |
+| **[originos-toolkit](https://github.com/cameleonnbss/originos-toolkit)** | Kotlin | App Android + CLI sans root : taux de rafraîchissement par appli, 39 tweaks réversibles, débloat, index no-root. |
+| **[Portable-USB-AI-Studio](https://github.com/cameleonnbss/Portable-USB-AI-Studio)** | JavaScript | Studio IA sur clé USB : texte, image, vidéo, 50+ voix TTS, chat vocal, agents de code, 30 plugins. |
+| **[autosecaudit](https://github.com/cameleonnbss/autosecaudit)** | Python | Scanner web et infra : 45+ modules, OSINT, sous-domaines, rapports HTML/JSON/MD, un seul exe Windows. |
+| **[dolphy-enhanced](https://github.com/cameleonnbss/dolphy-enhanced)** | Kotlin | NFC/RFID, Bluetooth, émulation matérielle, base de cartes, wordlists, 15 langues. |
+| **[aegis-antivirus](https://github.com/cameleonnbss/aegis-antivirus)** | Rust | Signatures SHA-256, heuristique PE, quarantaine AES-256-GCM, protection temps réel, filtre DNS, interface web locale. |
+| **[DiskScope-CLI](https://github.com/cameleonnbss/DiskScope-CLI)** | C | Analyseur de stockage Windows 100 % CLI : scans parallèles, inventaire Steam/Epic, doublons, nettoyage, rapports txt/json/html/csv. |
+
+## Dépôts populaires
+
+<p align="center">
+  <a href="https://github.com/cameleonnbss/dolphy-enhanced"><img src="https://github-readme-stats-sooty-eta-88.vercel.app/api/pin/?username=cameleonnbss&repo=dolphy-enhanced&bg_color=0d1117&title_color=ef4444&icon_color=ef4444&text_color=c9d1d9&hide_border=true" width="47%" alt="dolphy-enhanced" /></a>
+  <a href="https://github.com/cameleonnbss/originos-toolkit"><img src="https://github-readme-stats-sooty-eta-88.vercel.app/api/pin/?username=cameleonnbss&repo=originos-toolkit&bg_color=0d1117&title_color=ef4444&icon_color=ef4444&text_color=c9d1d9&hide_border=true" width="47%" alt="originos-toolkit" /></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cameleonnbss/cameleonnbss/main/assets/frise.svg" width="55%" alt="" />
+</p>
 
 ## Contributions
 
@@ -66,5 +85,3 @@ OS maison, outils Android, IA locale, sécurité offensive.
   <img src="https://raw.githubusercontent.com/cameleonnbss/cameleonnbss/output/github-snake.svg" alt="Serpent de contributions" />
 </picture>
 </p>
-
-<p align="center"><sub>Construit la nuit, testé le matin.</sub></p>
