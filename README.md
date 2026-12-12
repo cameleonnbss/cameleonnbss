@@ -38,12 +38,12 @@
 ## Statistiques
 
 <p align="center">
-  <img src="https://github-readme-stats-sooty-eta-88.vercel.app/api?username=cameleonnbss&show_icons=true&title_color=ef4444&icon_color=ef4444&bg_color=0d1117&text_color=c9d1d9&hide_border=true&include_all_commits=true" width="47%" alt="Statistiques GitHub de cameleonnbss" />
-  <img src="https://github-readme-stats-sooty-eta-88.vercel.app/api/top-langs/?username=cameleonnbss&layout=compact&title_color=ef4444&bg_color=0d1117&text_color=c9d1d9&hide_border=true&langs_count=12&size_weight=0.7&count_weight=0.3&hide=Batchfile,PowerShell" width="47%" alt="Langages les plus utilisés" />
+  <img src="https://github-readme-stats-sooty-eta-88.vercel.app/api?username=cameleonnbss&show_icons=true&title_color=ef4444&icon_color=ef4444&bg_color=0d1117&text_color=c9d1d9&hide_border=true&include_all_commits=true&locale=fr" width="47%" alt="Statistiques GitHub de cameleonnbss" />
+  <img src="https://github-readme-stats-sooty-eta-88.vercel.app/api/top-langs/?username=cameleonnbss&layout=compact&title_color=ef4444&bg_color=0d1117&text_color=c9d1d9&hide_border=true&langs_count=12&size_weight=0.7&count_weight=0.3&hide=Batchfile,PowerShell&locale=fr" width="47%" alt="Langages les plus utilisés" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=cameleonnbss&theme=dark&background=0d1117&border=0d1117&stroke=ef4444&ring=ef4444&fire=ef4444&currStreakLabel=ef4444&sideLabels=c9d1d9&dates=8b949e" width="60%" alt="Série de jours de contribution" />
+  <img src="https://streak-stats.demolab.com?user=cameleonnbss&theme=dark&background=0d1117&border=0d1117&stroke=ef4444&ring=ef4444&fire=ef4444&currStreakLabel=ef4444&sideLabels=c9d1d9&dates=8b949e&locale=fr" width="60%" alt="Série de jours de contribution" />
 </p>
 
 <p align="center">
