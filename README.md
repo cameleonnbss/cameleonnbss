@@ -1,11 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/cameleonnbss/cameleonnbss/main/assets/entete.svg" width="100%" alt="cameleonnbss — systèmes, Android, IA locale, sécurité" />
-</p>
 
-<p align="center">
-  <b>Je construis des systèmes, pas des démos.</b><br />
-  Un noyau C/ASM qui boote en BIOS et UEFI. Des outils Android sans root. Une IA qui tient sur une clé USB. Des scanners de sécurité livrés en exe.
-</p>
 
 <p align="center">
   <a href="https://github.com/cameleonnbss?tab=repositories"><img src="https://img.shields.io/badge/d%C3%A9p%C3%B4ts-voir%20tout-ef4444?style=flat-square&labelColor=0d1117" alt="Voir tous les dépôts" /></a>
