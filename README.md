@@ -1,11 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/cameleonnbss/cameleonnbss/main/assets/entete.svg" width="100%" alt="cameleonnbss — systems, Android, local AI, security" />
-</p>
 
-<p align="center">
-  <b>I build systems, not demos.</b><br />
-  A C/ASM kernel that boots in BIOS and UEFI. Android tools without root. Local AI on a USB stick. Security scanners shipped as one exe.
-</p>
 
 <p align="center">
   <a href="https://github.com/cameleonnbss?tab=repositories"><img src="https://img.shields.io/badge/repos-see%20all-ef4444?style=flat-square&labelColor=0d1117" alt="See all repositories" /></a>
